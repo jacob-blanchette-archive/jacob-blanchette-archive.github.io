@@ -44,17 +44,16 @@
       "collection_id": "political-gatherings",
       "page_title": "Political Gatherings",
       "page_eyebrow": "Community & Civic Life · Politics & Activism",
-      "page_lead": "Photographs of people gathered outdoors near a brick building, provisionally associated with political activity.",
+      "page_lead": "Public gatherings, political events, and civic participation.",
       "parent_href": "politics-activism.html",
       "parent_label": "Politics & Activism",
       "history_eyebrow": "Political and civic life",
-      "history_heading": "An outdoor gathering",
+      "history_heading": "Political and civic participation",
       "history_paragraphs": [
-        "People converse, pose together, serve food, and sit in an outdoor audience. Several photographs show a brick-building backdrop; another depicts two people in conversation beside a building. Some participants appear to hold papers or wear buttons.",
-        "The collection steward considers these scenes likely to be associated with political activity. The particular occasion, participants, organizers, date, and location remain unknown; the original physical association of all the photographs has not been established."
+        "Political gatherings provide opportunities for public discussion, community organizing, and civic participation. Jacob Blanchette's photographs offer views of the social interactions surrounding these gatherings, including conversations, shared meals, and people assembled outdoors."
       ],
       "gallery_eyebrow": "The photographs",
-      "gallery_heading": "Photographs of the gathering",
+      "gallery_heading": "Photographs of political gatherings",
       "documents": []
     },
     {
@@ -63,7 +62,7 @@
       "collection_id": "community-baseball",
       "page_title": "Community Sports",
       "page_eyebrow": "Community & Civic Life",
-      "page_lead": "Photographs of community ball games and young athletes in uniform.",
+      "page_lead": "Recreational athletics, team sports, and sporting events.",
       "parent_href": "community.html",
       "parent_label": "Recreation & Events",
       "history_eyebrow": "Community recreation",
@@ -81,7 +80,7 @@
       "collection_id": "community-gatherings",
       "page_title": "Festivals and Parades",
       "page_eyebrow": "Community & Civic Life",
-      "page_lead": "Street processions, musical performances, and outdoor community gatherings.",
+      "page_lead": "Street processions, musical performances, and community celebrations.",
       "parent_href": "community.html",
       "parent_label": "Recreation & Events",
       "history_eyebrow": "Community events",
@@ -118,7 +117,7 @@
       "collection_id": "landscapes",
       "page_title": "Landscapes",
       "page_eyebrow": "People & Places",
-      "page_lead": "Photographs of open parkland, pathways, water, and the urban skyline.",
+      "page_lead": "Views of natural environments, architecture, and urban landscapes.",
       "parent_href": "collections.html",
       "parent_label": "All collections",
       "history_eyebrow": "The photographs",
