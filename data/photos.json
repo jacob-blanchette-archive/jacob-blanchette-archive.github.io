@@ -8508,25 +8508,35 @@
     "id": "JB-000370",
     "collection_id": "community-gatherings",
     "order": 1,
-    "title": "Mounted riders on an urban street",
-    "caption": "Riders on horses, some wearing broad-brimmed hats, moving along a city street as onlookers stand nearby.",
-    "description": "Mounted riders proceed along a city street. The exact occasion, date and location have not been established. This is a conventional crop from a supplied office scan; the original scan is retained privately.",
+    "title": "Oakland Black Cowboy Parade",
+    "caption": "Mounted riders proceed along a street in West Oakland during the Black Cowboy Parade. First held in 1975 in conjunction with the Oakland Museum exhibition Blacks in the West, the annual parade celebrates the contributions of African American cowboys and pioneers to the history of the American West.",
+    "description": "The collection steward identified this photograph as the Black Cowboy Parade in West Oakland in November 2026. The specific year, street and participants have not been independently established. Conventional crop from a supplied office scan; the original scan is retained privately.",
     "image": "assets/images/festivals-parades/JB-000370.webp",
     "alt": "Riders on horses, some wearing broad-brimmed hats, moving along a city street as onlookers stand nearby.",
     "people": [],
     "date": "Date not established",
-    "place": "Location not established",
+    "place": "West Oakland, California (collection-steward identification)",
     "original_group": "Original physical arrangement not documented; standalone office scan supplied November 2026.",
     "album_page": "",
     "page_number": null,
     "page_position": "",
-    "identification_status": "People, event, date and location not independently identified",
+    "identification_status": "Black Cowboy Parade identified by collection steward; exact year, street and participants unverified",
     "digitization_tier": "Office-scanner PDF; non-generative crop",
     "image_processing": "Conventional orientation and crop; non-generative WebP web derivative",
     "image_review_status": "Cropping visually reviewed; catalog identifications provisional",
     "photographer": "Jacob Blanchette (collection-steward attribution)",
     "published": true,
-    "presentation_label": "Conventional crop · non-generative"
+    "presentation_label": "Conventional crop · non-generative",
+    "historical_sources": [
+      {
+        "label": "African American Museum & Library at Oakland — Black Cowboys",
+        "url": "https://oaklandlibrary.org/content/black-cowboys/"
+      },
+      {
+        "label": "Oakland Black Cowboy Association Records (MS 190)",
+        "url": "https://oaklandlibrary.org/archival_post/oakland-black-cowboy-association-records/"
+      }
+    ]
   },
   {
     "id": "JB-000371",
@@ -8773,7 +8783,7 @@
     "collection_id": "community-gatherings",
     "order": 2,
     "title": "Singer performing beside an upright-bass player",
-    "caption": "A singer performs into a handheld microphone beside a musician playing an upright bass.",
+    "caption": "A vocalist performs into a handheld microphone alongside an upright-bass player. The photograph may depict one of the jazz festivals photographed by Jacob Blanchette.",
     "description": "The collection steward suggests this may be a jazz-festival performance. The performers, festival, venue, and date have not been identified.",
     "people": [],
     "date": "Date not established",
@@ -9033,8 +9043,8 @@
     "collection_id": "community-gatherings",
     "order": 10,
     "title": "Mounted riders on a city street",
-    "caption": "Riders in western hats proceed on horseback along a paved city street.",
-    "description": "Similar in subject to the archive's other mounted-rider photographs; the exact procession, location and date remain unconfirmed.",
+    "caption": "Riders wearing western hats proceed on horseback along a city street. The procession may be associated with Oakland's Black Cowboy Parade, a longstanding celebration of African American equestrian heritage.",
+    "description": "Visually related to JB-000370, which the collection steward identified as the West Oakland Black Cowboy Parade. Association of this specific photograph with the parade, location and exposure date remain unconfirmed.",
     "people": [],
     "date": "Date not established",
     "place": "Location not established",
@@ -9050,7 +9060,17 @@
     "image_review_status": "Crop and orientation visually reviewed; identification and reproduction rights under review",
     "photographer": "Jacob Blanchette (collection-steward attribution; item-level verification pending)",
     "published": true,
-    "presentation_label": "Conventional crop · non-generative"
+    "presentation_label": "Conventional crop · non-generative",
+    "historical_sources": [
+      {
+        "label": "African American Museum & Library at Oakland — Black Cowboys",
+        "url": "https://oaklandlibrary.org/content/black-cowboys/"
+      },
+      {
+        "label": "Oakland Black Cowboy Association Records (MS 190)",
+        "url": "https://oaklandlibrary.org/archival_post/oakland-black-cowboy-association-records/"
+      }
+    ]
   },
   {
     "id": "JB-000419",
