@@ -8893,7 +8893,7 @@
     "collection_id": "landscapes",
     "order": 1,
     "title": "Urban parkland at Lake Merritt",
-    "caption": "Trees frame an expanse of lawn, with buildings visible in the distance.",
+    "caption": "Trees frame an expanse of lawn, with Oakland's skyline visible in the distance. Originally a tidal estuary, Lake Merritt became a protected wildlife refuge in 1870. The development of public parkland along its shores in the early twentieth century helped establish the lake as an important civic and recreational space.",
     "description": "Lake Merritt, Oakland, identified by the collection steward on November 30, 2026. A curved office tower may be the same one visible in JB-000424; building identification, precise viewpoint and exposure date remain unverified.",
     "people": [],
     "date": "Date not established",
@@ -8910,14 +8910,24 @@
     "image_review_status": "Crop and orientation reviewed; identification and rights under review",
     "photographer": "Jacob Blanchette (collection-steward attribution; item-level verification pending)",
     "published": true,
-    "presentation_label": "Conventional crop · non-generative"
+    "presentation_label": "Conventional crop · non-generative",
+    "historical_sources": [
+      {
+        "label": "Lake Merritt Institute — A Brief History",
+        "url": "https://lakemerrittinstitute.org/history-2/"
+      },
+      {
+        "label": "Lake Merritt historical timeline",
+        "url": "https://www.lakemerritt.org/history.html"
+      }
+    ]
   },
   {
     "id": "JB-000424",
     "collection_id": "landscapes",
     "order": 2,
     "title": "Waterfront path at Lake Merritt",
-    "caption": "People walk and jog beside the water, with office towers rising in the distance.",
+    "caption": "People walk and jog along the waterfront, with office towers rising in the distance. Postwar commercial development transformed the skyline surrounding Lake Merritt, bringing modern architecture into proximity with one of Oakland's longstanding public recreational spaces.",
     "description": "Lake Merritt, Oakland, identified by the collection steward on November 30, 2026. A curved high-rise beyond the water resembles the building in JB-000418. The building identification, exposure dates and physical relationship of the photographs remain unverified.",
     "people": [],
     "date": "Date not established",
@@ -8934,7 +8944,17 @@
     "image_review_status": "Crop and orientation reviewed; identification and rights under review",
     "photographer": "Jacob Blanchette (collection-steward attribution; item-level verification pending)",
     "published": true,
-    "presentation_label": "Conventional crop · non-generative"
+    "presentation_label": "Conventional crop · non-generative",
+    "historical_sources": [
+      {
+        "label": "The Cultural Landscape Foundation — Kaiser Center history",
+        "url": "https://www.tclf.org/sites/default/files/landslide/2008/kaiser/history.html"
+      },
+      {
+        "label": "Lake Merritt historical timeline",
+        "url": "https://www.lakemerritt.org/history.html"
+      }
+    ]
   },
   {
     "id": "JB-000411",
@@ -9157,7 +9177,7 @@
     "collection_id": "portraits",
     "order": 4,
     "title": "Two people posing together",
-    "caption": "One wears a shirt bearing the name of the ARCO Jesse Owens Games.",
+    "caption": "One of the subjects wears an ARCO Jesse Owens Games shirt. Established in 1965, the games provided opportunities for young people to participate in track and field and carried forward the legacy of the Olympic athlete Jesse Owens.",
     "description": "The shirt identifies an event name, not the date or occasion of this photograph. Neither person has been identified.",
     "people": [],
     "date": "Date not established",
@@ -9174,6 +9194,16 @@
     "image_review_status": "Crop and orientation visually reviewed; identification and reproduction rights under review",
     "photographer": "Jacob Blanchette (collection-steward attribution; item-level verification pending)",
     "published": true,
-    "presentation_label": "Conventional crop · non-generative"
+    "presentation_label": "Conventional crop · non-generative",
+    "historical_sources": [
+      {
+        "label": "Ohio State University Libraries — Jesse Owens timeline",
+        "url": "https://library.osu.edu/timeline"
+      },
+      {
+        "label": "Case Western Reserve University — Jesse Owens",
+        "url": "https://case.edu/ech/articles/o/owens-jesse"
+      }
+    ]
   }
 ]
