@@ -104,3 +104,20 @@ Validate the generated pages, gallery contract, preview contract and spacing con
 ## People & Places and Landscapes (November 2026)
 
 The top-level theme is **People & Places**, containing **Portraits** and **Landscapes**. New direct page `landscapes.html` shows only approved JB-000418 and JB-000424, both conventional non-generative scan derivatives, with photography attribution supplied by the steward. Both Home and Collections use JB-000424 as the matching 16:10 preview with the photo-level citation credit outside the card. The gallery uses public `collection_id=landscapes`; the private source group retains archival identifier `PLACES-LANDSCAPES` for backward compatibility. Do not infer verified location, exposure date or common physical grouping from the similar buildings; Lake Merritt / Kaiser Center remains a research lead. The portraits page retains its own direct photographic layout and archive IDs.
+
+
+## Caption standards
+
+Keep title (concise identification), caption (subject and historical relevance), creator credit, and archival record (provenance, evidence, dating, reproduction and citation) distinct and complementary.
+
+| Role | Purpose | Typical length, not a requirement |
+| --- | --- | --- |
+| Gallery photograph | Identify or describe the photographed subject and relevant context. | 1–2 sentences |
+| Biographical illustration | Identify the subject and explain its relevance to Jacob's life. | 2–4 sentences |
+| Historical document | Identify the document, its date and source where established, and explain what it demonstrates. | 1–3 sentences |
+
+Apply subject-centered writing, historical relevance, evidence discipline, economy, narrative independence, complementarity and accurate attribution. Use present tense for visible content and past tense for historical events. Use complete sentences for descriptive captions; simple identification phrases are acceptable for portraits. Use Jacob Blanchette as the routine public name, full names for established subjects when appropriate, and preserve verbatim documentary names. Avoid unsupported interpretations. Keep routine processing details in source notes; retain qualifications essential to a historical claim. Distinguish the depicted person, photographer, document creator and institutional source.
+
+Review each caption for **accuracy, relevance, structure, style and integration** with its surrounding page. Verify claims against private evidence and image correspondence against the actual photograph; source-only checks are not visual verification. Do not mechanically rewrite approved captions.
+
+Run `python3 scripts/check_caption_contract.py --json-report caption-report.json` for the public caption contract. Missing captions, invalid record references and conflicting creator identities are structural errors. Title repetition, length, process language, redundant credit, punctuation and possible historical discrepancies are nonblocking advisories; investigate rather than automatically correct them. Length thresholds are review prompts, not limits. The checker cannot establish historical truth, image identity, rights or narrative quality. Editorial-only public IDs are registered in `data/editorial-records.json`; do not invent IDs for unregistered illustrations or duplicate gallery records. The registry is a public derivative, not the private catalog.
