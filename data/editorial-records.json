@@ -1,0 +1,32 @@
+[
+  {
+    "id": "JB-000001",
+    "type": "photograph",
+    "image": "assets/images/JB-000001_phone_web.webp",
+    "photographer": "Photographer not established"
+  },
+  {
+    "id": "JB-000059",
+    "type": "photograph",
+    "image": "assets/images/portrait/JB-000059_web.webp",
+    "photographer": "Photographer not established"
+  },
+  {
+    "id": "JB-000224",
+    "type": "document",
+    "image": "assets/images/bfhf-1990/program/JB-000224.webp",
+    "photographer": "Creator not established"
+  },
+  {
+    "id": "JB-000400",
+    "type": "document",
+    "image": "assets/images/brg-building/documents/building-campaign-flyer.webp",
+    "photographer": "Creator not established"
+  },
+  {
+    "id": "JB-000401",
+    "type": "document",
+    "image": "assets/images/brg-building/documents/building-campaign-announcement.webp",
+    "photographer": "Creator not established"
+  }
+]
