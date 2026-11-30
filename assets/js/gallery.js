@@ -72,6 +72,9 @@ function show(){
  $('viewer-title').textContent=r.title||'Untitled photograph';
  const captionText=displayCaption(r);$('viewer-caption').textContent=captionText;$('viewer-caption').hidden=!captionText;
  $('viewer-description').textContent=r.description||'';
+ const historicalSources=Array.isArray(r.historical_sources)?r.historical_sources:[];
+ if(historicalSources.length){const target=$('viewer-description');const links=el('span','historical-sources');links.append(document.createElement('br'),document.createTextNode('Historical sources: '));let count=0;for(const source of historicalSources){let url;try{url=new URL(source.url)}catch(e){continue}if(url.protocol!=='https:'||!source.label)continue;if(count++)links.append(document.createTextNode(' · '));const a=el('a','',source.label);a.href=url.href;a.target='_blank';a.rel='noopener noreferrer';links.append(a)}if(count)target.append(links);}
+
  $('viewer-credit').textContent=isJacobPhotograph(r)?'Photograph by Jacob Blanchette':'Printed or documentary item · creator not established';
  $('viewer-citation-text').textContent=citationFor(r);
  $('viewer-citation').open=false;
