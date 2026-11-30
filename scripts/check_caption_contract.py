@@ -234,6 +234,8 @@ def audit(photos, editorial, pages):
     for row in editorial:
         register(row, False)
     counts["gallery-records"] = len(photos)
+    for collection_id, n in sorted(Counter(row.get("collection_id") or "<missing>" for row in photos).items()):
+        counts[f"collection:{collection_id}"] = n
     counts["editorial-only-records"] = len(editorial)
     for row in photos:
         pid = row.get("id", "<missing>")
@@ -246,6 +248,8 @@ def audit(photos, editorial, pages):
         caption = row.get("caption") or ""
         if re.search(r"\bPhotograph(?:ed)? by Jacob Blanchette\b", caption, re.I):
             check_credit("Jacob Blanchette", row.get("photographer"), pid)
+        if re.search(r"\bphotographer (?:unknown|not established|and date unknown)\b", caption, re.I):
+            check_credit("Photographer unknown", row.get("photographer"), pid)
 
     for path, source in sorted(pages.items()):
         page = Page(source)
@@ -262,12 +266,16 @@ def audit(photos, editorial, pages):
                 error("missing-credit", where, "Editorial viewer has no creator credit")
             if not compact(a.get("data-title")):
                 error("missing-viewer-title", where, "Editorial viewer has no descriptive title")
+            if a.get("data-creator"):
+                check_credit(a["data-creator"], credit, where)
             if a.get("data-type") == "document" and creator(credit) == "jacob blanchette":
                 warn("document-credit", where, "Verify creator of printed document separately from photographer")
             if pid:
                 row = check_id(pid, where)
                 if row:
-                    check_credit(a.get("data-creator") or credit, row.get("photographer"), where)
+                    check_credit(credit, row.get("photographer"), where)
+                    if a.get("data-creator"):
+                        check_credit(a["data-creator"], row.get("photographer"), where)
                     img = a.get("data-image") or (f["images"][0] if f and f["images"] else "")
                     allowed = {image_path(row.get(k)) for k in ("image", "source_image")} - {""}
                     if img and allowed and image_path(img) not in allowed:
